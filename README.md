@@ -3,7 +3,7 @@ Spring Boot CRUD Application
 This Spring Boot project demonstrates CRUD (Create, Read, Update, Delete) operations using Spring Boot, Spring Data JPA, and a relational database.
 It is designed to help you learn how to build RESTful APIs and manage data efficiently.
 
-🚀 Features
+🚀 Features :
     ➕ Create a new record
     📄 Fetch single and multiple records
     ✏️ Update existing records
@@ -11,12 +11,12 @@ It is designed to help you learn how to build RESTful APIs and manage data effic
     🗄️ Persistence using JPA/Hibernate
     📡 REST APIs using Spring Web
 
-🛠️ Technologies Used
+🛠️ Technologies Used :
     Java 1.8 (or your version)
     Spring Boot
     Spring Web
     Spring Data JPA
     Hibernate
 
-MySQL Database
-Maven
+MySQL Database,
+Maven build
