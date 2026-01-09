@@ -12,7 +12,7 @@ It is designed to help you learn how to build RESTful APIs and manage data effic
     📡 REST APIs using Spring Web
 
 🛠️ Technologies Used :
-    Java 1.8 (or your version)
+    Java 1.8 
     Spring Boot
     Spring Web
     Spring Data JPA
